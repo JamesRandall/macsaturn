@@ -1,0 +1,11 @@
+[package]
+name = "saturn-core"
+description = "A Sega Saturn emulation core: no UI, clocks or threads"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde_json = "1"
+flate2 = "1"
+chd = "0.3"

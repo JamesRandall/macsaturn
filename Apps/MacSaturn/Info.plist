@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>MacSaturn</string>
+    <key>CFBundleIdentifier</key><string>com.accidentalfish.macsaturn</string>
+    <key>CFBundleName</key><string>MacSaturn</string>
+    <key>CFBundleDisplayName</key><string>MacSaturn</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleIconName</key><string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.entertainment</string>
+    <key>LSSupportsGameMode</key><true/>
+    <key>GCSupportsControllerUserInteraction</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSHumanReadableCopyright</key><string>Games are not included; use discs you own.</string>
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeName</key><string>MacSaturn Save State</string>
+            <key>CFBundleTypeRole</key><string>Editor</string>
+            <key>LSHandlerRank</key><string>Owner</string>
+            <key>LSItemContentTypes</key><array><string>com.accidentalfish.macsaturn.state</string></array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeName</key><string>Saturn Disc Image</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>Default</string>
+            <key>LSItemContentTypes</key><array><string>com.accidentalfish.macsaturn.cue</string><string>com.accidentalfish.macsaturn.chd</string><string>com.accidentalfish.macsaturn.ccd</string><string>com.accidentalfish.macsaturn.mds</string></array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeName</key><string>Saturn Program</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>Alternate</string>
+            <key>LSItemContentTypes</key><array><string>com.accidentalfish.macsaturn.program</string><string>public.assembly-source</string></array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeName</key><string>Disc Image</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>Alternate</string>
+            <key>LSItemContentTypes</key><array><string>public.iso-image</string></array>
+        </dict>
+    </array>
+    <key>UTExportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeIdentifier</key><string>com.accidentalfish.macsaturn.state</string>
+            <key>UTTypeDescription</key><string>MacSaturn Save State</string>
+            <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><array><string>macsaturnstate</string></array></dict>
+        </dict>
+    </array>
+    <key>UTImportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeIdentifier</key><string>com.accidentalfish.macsaturn.cue</string>
+            <key>UTTypeDescription</key><string>Cue Sheet</string>
+            <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><array><string>cue</string></array></dict>
+        </dict>
+        <dict>
+            <key>UTTypeIdentifier</key><string>com.accidentalfish.macsaturn.chd</string>
+            <key>UTTypeDescription</key><string>Compressed Disc Image</string>
+            <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><array><string>chd</string></array></dict>
+        </dict>
+        <dict>
+            <key>UTTypeIdentifier</key><string>com.accidentalfish.macsaturn.ccd</string>
+            <key>UTTypeDescription</key><string>CloneCD Disc Image</string>
+            <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><array><string>ccd</string></array></dict>
+        </dict>
+        <dict>
+            <key>UTTypeIdentifier</key><string>com.accidentalfish.macsaturn.mds</string>
+            <key>UTTypeDescription</key><string>Media Descriptor Disc Image</string>
+            <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><array><string>mds</string></array></dict>
+        </dict>
+        <dict>
+            <key>UTTypeIdentifier</key><string>com.accidentalfish.macsaturn.program</string>
+            <key>UTTypeDescription</key><string>Saturn Program</string>
+            <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><array><string>elf</string><string>sh2</string></array></dict>
+        </dict>
+    </array>
+</dict>
+</plist>

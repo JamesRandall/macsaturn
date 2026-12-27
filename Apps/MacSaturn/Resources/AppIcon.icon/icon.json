@@ -1,0 +1,16 @@
+{
+  "fill" : { "linear-gradient" : [ "srgb:0.27000,0.28000,0.31000,1.00000", "srgb:0.07000,0.07500,0.09000,1.00000" ] },
+  "groups" : [
+    {
+      "layers" : [ { "image-name" : "buttons.png", "name" : "buttons" } ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.6 },
+      "translucency" : { "enabled" : false, "value" : 0.5 }
+    },
+    {
+      "layers" : [ { "image-name" : "front.png", "name" : "front" }, { "image-name" : "world.png", "name" : "world" }, { "image-name" : "back.png", "name" : "back" } ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.45 },
+      "translucency" : { "enabled" : false, "value" : 0.5 }
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}

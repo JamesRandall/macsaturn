@@ -1,0 +1,13 @@
+[package]
+name = "saturn-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "saturn"
+crate-type = ["staticlib"]
+
+[dependencies]
+saturn-core = { path = "../core" }
+serde_json = "1"

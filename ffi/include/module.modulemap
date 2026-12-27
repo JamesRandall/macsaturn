@@ -1,0 +1,5 @@
+module CSaturn {
+    header "saturn.h"
+    link "saturn"
+    export *
+}

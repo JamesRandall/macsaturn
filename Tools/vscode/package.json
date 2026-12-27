@@ -1,0 +1,58 @@
+{
+  "name": "macsaturn-debug",
+  "displayName": "MacSaturn: Saturn debugger",
+  "description": "Debug Saturn programs on MacSaturn: breakpoints in your source, stepping forwards and backwards, registers, memory, disassembly and watchpoints.",
+  "version": "0.1.0",
+  "publisher": "AcornPlayground",
+  "license": "GPL-3.0-or-later",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Debuggers"],
+  "keywords": ["sega saturn", "sh2", "assembly", "emulator"],
+  "main": "./extension.js",
+  "activationEvents": ["onDebugResolve:macsaturn", "onDebugDynamicConfigurations:macsaturn"],
+  "contributes": {
+    "configuration": {
+      "title": "MacSaturn",
+      "properties": {
+        "macsaturn.server": {
+          "type": "string",
+          "default": "",
+          "description": "Where macsaturn-mcp is. Leave it empty to use the one in MacSaturn, wherever the app is."
+        }
+      }
+    },
+    "breakpoints": [{ "language": "c" }, { "language": "cpp" }, { "language": "rust" }, { "language": "asm" }, { "language": "superh" }],
+    "debuggers": [
+      {
+        "type": "macsaturn",
+        "label": "MacSaturn (Saturn)",
+        "configurationAttributes": {
+          "launch": {
+            "required": ["program"],
+            "properties": {
+              "program": { "type": "string", "description": "What to run: SH-2 source, which MacSaturn assembles itself, an ELF, a raw binary, or a disc image." },
+              "symbols": { "type": "string", "description": "An ELF or map file to take names and lines from, when the program is a raw binary or a disc." },
+              "disc": { "type": "string", "description": "A disc image to put in the drive with the program." },
+              "stopOnEntry": { "type": "boolean", "default": false, "description": "Stop at the program's first instruction." },
+              "window": { "type": "boolean", "default": true, "description": "Run in the MacSaturn window. Otherwise in a hidden console." }
+            }
+          },
+          "attach": {
+            "properties": {
+              "symbols": { "type": "string", "description": "An ELF or map file to take names and lines from." },
+              "stopOnEntry": { "type": "boolean", "default": false, "description": "Stop as soon as it's attached." }
+            }
+          }
+        },
+        "initialConfigurations": [
+          { "type": "macsaturn", "request": "launch", "name": "Run on MacSaturn", "program": "${workspaceFolder}/build/game.elf" }
+        ],
+        "configurationSnippets": [
+          { "label": "MacSaturn: Run a program", "body": { "type": "macsaturn", "request": "launch", "name": "Run on MacSaturn", "program": "^\"\\${workspaceFolder}/${1:build/game.elf}\"" } },
+          { "label": "MacSaturn: Run a disc, with symbols", "body": { "type": "macsaturn", "request": "launch", "name": "Run the disc on MacSaturn", "program": "^\"\\${workspaceFolder}/${1:dist/game.cue}\"", "symbols": "^\"\\${workspaceFolder}/${2:build/game.elf}\"" } },
+          { "label": "MacSaturn: Attach to the console in the window", "body": { "type": "macsaturn", "request": "attach", "name": "Attach to MacSaturn" } }
+        ]
+      }
+    ]
+  }
+}

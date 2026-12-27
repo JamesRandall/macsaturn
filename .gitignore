@@ -1,0 +1,10 @@
+.DS_Store
+target/
+.build/
+build/
+.env.local
+bios/
+discs/
+xcuserdata/
+/build
+/.build
