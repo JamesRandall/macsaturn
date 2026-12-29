@@ -43,7 +43,7 @@ DEV=1 scripts/build-app.sh      # while working on it: quicker
 
 MacSaturn's own BIOS (`core/src/bios.s`, and `bios.rs`) starts discs and programs, does the system calls that the programmers' manuals describe (interrupts and their masks, semaphores, changing the clock, the SCU, and the backup memory library), and has a start screen and a CD player. It skips the security code on discs, and includes none of Sega's.
 
-It has no settings screens, no Video CD, and nothing at the addresses inside Sega's that aren't documented, so a game that relies on those won't work with it. For that, add a copy of your own console's (512 KB) in Settings ▸ BIOS, or with `--bios` to the command line tools. It's known by its hash, and a save state remembers which it had. We've no real one to test with, so that's **untried**.
+It has no settings screens, no Video CD, and nothing at the addresses inside Sega's that aren't documented, so a game that relies on those won't work with it. For that, add a copy of your own console's (512 KB) in Settings ▸ BIOS, or with `--bios` to the command line tools. It's known by its hash, and a save state remembers which it had.
 
 ## The debugger (⌘D)
 
@@ -95,8 +95,6 @@ The core's own tests are written from public documentation, and cover each chip,
 - **SH-2**: there's no public suite for it, so it's checked against SingleStepTests' SH-4 one, where the two processors agree: all 66,500 cases in 133 of its 233 files. The rest are for instructions the SH-2 hasn't got, or that differ. Set `SST_SH4` to its folder. That says nothing of time, or of the SH-2's own `mac` and divider, which only our own tests cover.
 - **68000**: all 317,500 cases in 127 files of SingleStepTests' m68000 suite, for registers, memory, each bus access and time. Set `SST_68000` to its `v1` folder.
 - **Homebrew**: Twelve Snakes, Disasteroids, Flicky's Flock, Save Game Copier and a minesweeper in high resolution start from their discs, and look right by eye. A test card in 480 lines shows its grid but not its words, and we don't know whose fault that is.
-
-**No commercial games have been tried**, nor a real BIOS, nor a compressed CHD (only a plain one), and neither the picture nor the sound has been compared with a real console's. Expect games to turn up problems.
 
 ## What it doesn't do yet
 
