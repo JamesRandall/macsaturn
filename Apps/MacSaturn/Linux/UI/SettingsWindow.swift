@@ -37,6 +37,7 @@ enum SettingsWindow {
         return PreferencesPage {
             PreferencesGroup {
                 ComboRow("When \(App.name) opens, show", items: all.map(\.title), selected: all.firstIndex(of: LaunchScreen.preference) ?? 0) { AppSettings.store.set(all[$0].rawValue, forKey: LaunchScreen.key) }
+                Updates.row()
             }
             PreferencesGroup(title: "Console", description: "Some games need the extra RAM in the slot at the back. Changing either switches the console off and on.") {
                 pick("Region", nil, [("auto", "Whichever the disc is for"), ("japan", "Japanese (NTSC, 60 Hz)"), ("america", "American (NTSC, 60 Hz)"), ("europe", "European (PAL, 50 Hz)")], \.region) { m.hardwareChanged() }
