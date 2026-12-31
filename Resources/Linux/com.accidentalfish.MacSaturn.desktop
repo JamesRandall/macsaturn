@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=MacSaturn
+GenericName=Sega Saturn Emulator
+Comment=The Sega Saturn: games, a library and a debugger
+Exec=@EXEC@ %U
+Icon=com.accidentalfish.MacSaturn
+Terminal=false
+StartupNotify=true
+Categories=Game;Emulator;
+Keywords=Sega;Saturn;Emulator;SH-2;Console;
+MimeType=application/x-cue;application/x-mame-chd;application/x-ccd;application/x-mds;application/x-macsaturn-program;text/x-asm;application/x-saturn-rom;application/vnd.efi.iso;application/x-macsaturn-state;

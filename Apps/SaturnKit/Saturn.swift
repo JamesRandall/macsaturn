@@ -63,6 +63,8 @@ public final class Saturn: @unchecked Sendable {
     public enum Stop: Int32 { case ran, frame, debugger }
     /// Its clocks, a second: they're what time's counted in.
     public static let hz = Double(SATURN_HZ)
+    /// And its sound's.
+    public static let soundRate = 44_100.0
     /// The console's own backup memory; and a cartridge's.
     public static let cardSizes = [Int(SATURN_CARD_SIZE), Int(SATURN_CARTRIDGE_SIZE)]
     public static let thumbnailSize = (width: Int(SATURN_THUMB_WIDTH), height: Int(SATURN_THUMB_HEIGHT))

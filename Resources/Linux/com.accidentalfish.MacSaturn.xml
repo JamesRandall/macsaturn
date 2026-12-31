@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The files MacSaturn opens, for the desktop's file manager. (Discs' types are the desktop's own already, but for .ccd and .mds.) -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-ccd">
+    <comment>CloneCD disc image</comment>
+    <generic-icon name="application-x-cd-image"/>
+    <glob pattern="*.ccd"/>
+  </mime-type>
+  <mime-type type="application/x-mds">
+    <comment>Media Descriptor disc image</comment>
+    <generic-icon name="application-x-cd-image"/>
+    <glob pattern="*.mds"/>
+  </mime-type>
+  <mime-type type="application/x-macsaturn-program">
+    <comment>Saturn program</comment>
+    <generic-icon name="application-x-executable"/>
+    <glob pattern="*.elf"/>
+    <glob pattern="*.sh2"/>
+  </mime-type>
+  <mime-type type="application/x-macsaturn-state">
+    <comment>MacSaturn save state</comment>
+    <generic-icon name="application-x-generic"/>
+    <glob pattern="*.macsaturnstate"/>
+  </mime-type>
+</mime-info>

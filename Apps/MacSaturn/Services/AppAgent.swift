@@ -1,7 +1,7 @@
 import Foundation
+import Observation
 import SaturnAgent
 import SaturnKit
-import SwiftUI
 
 /// What agents have done here.
 @MainActor @Observable

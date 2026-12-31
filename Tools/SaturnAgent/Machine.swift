@@ -82,5 +82,13 @@ public final class HeadlessMachine: AgentMachine, @unchecked Sendable {
 public func isProgram(_ path: String) throws -> Bool { try Saturn.command("kind", ["path": path]) as? String == "program" }
 
 public enum AgentPaths {
+    #if os(Linux)
+    /// The XDG data folder's.
+    public static var supportDirectory: String {
+        let data = ProcessInfo.processInfo.environment["XDG_DATA_HOME"].flatMap { $0.hasPrefix("/") ? $0 : nil } ?? NSHomeDirectory() + "/.local/share"
+        return data + "/MacSaturn"
+    }
+    #else
     public static var supportDirectory: String { NSHomeDirectory() + "/Library/Application Support/MacSaturn" }
+    #endif
 }

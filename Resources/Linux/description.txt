@@ -1,0 +1,5 @@
+Description: Sega Saturn emulator
+ MacSaturn emulates the Sega Saturn, with a BIOS of its own. It has a game
+ library, save states and rewind, windows for discs and backup memory, a
+ debugger that steps backwards, windows that look inside the hardware, and an
+ MCP server for AI agents (macsaturn-mcp).
